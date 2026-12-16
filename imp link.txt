@@ -15,3 +15,6 @@ https://baserow.io/form/X6Ku7Cjm1Hx6zzQamgZJ2WjXEHv48NHsh5aE45gCMfc
 
 labmanual
 https://github.com/KloudKraft-in/vectorsense-dec26
+
+rag agent lab 
+https://github.com/deeksharm/BuildAiAgent/tree/main/Day2
