@@ -7,4 +7,4 @@ run this first
  
 .\.venv\Scripts\Activate.ps1
  
-https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?view=azure-cli-latest&pivots=msi
+az install = https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?view=azure-cli-latest&pivots=msi
