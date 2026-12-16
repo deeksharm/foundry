@@ -10,7 +10,9 @@ client = OpenAI(
 
 
 pip install fastapi
+
 pip install python-multipart
+
 python -m pip install "fastapi[standard]"
 
 
