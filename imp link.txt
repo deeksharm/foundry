@@ -11,3 +11,7 @@ az install = https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windo
 
 Hi Everyone please mention the preferred timeslot for lab access
 https://baserow.io/form/X6Ku7Cjm1Hx6zzQamgZJ2WjXEHv48NHsh5aE45gCMfc
+
+
+labmanual
+https://github.com/KloudKraft-in/vectorsense-dec26
